@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kontakt — Sindets Balance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Spring til indhold</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <button id="burgerBtn3" class="burger" aria-controls="site-nav" aria-expanded="false" aria-label="Åbn menu">
+        <span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span>
+      </button>
+
+      <div class="brand">
+        <h1 class="site-title">Sindets Balance</h1>
+      </div>
+
+      <nav id="site-nav" class="site-nav" role="navigation" aria-label="Hovednavigation">
+        <a href="index.html">Forside</a>
+        <a href="underside1.html">Hvad er angst?</a>
+        <a href="underside2.html">Kontakt os</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1" role="main">
+    <button class="read-btn" id="readContact" aria-controls="contactIntro">🔊 Læs op</button>
+
+    <h2 id="contactIntro">Har du spørgsmål eller brug for støtte? Vi lytter og støtter</h2>
+    <section id="contactText" class="text-section">
+        <p> Vores team står altid klar til at hjælpe og lytte. Vi bestræber os på at skabe  et trygt og nærværende rum for alle, der søger 
+støtte eller vejledning. 
+Du kan kontakte os alle ugens dage mellem 07:00 og 21:30, hvor vi sidder 
+klar til at besvare dine henvendelser.</p>
+
+    <section class="contact-layout">
+      <div class="contact-form-card" aria-labelledby="kontaktTitel">
+        <h3 id="skrivtilos">Skriv til os</h3>
+
+
+        <form class="contact-form" aria-describedby="formHelp" novalidate>
+          <p id="formHelp" class="small">Opfyld formularen her.</p>
+
+          <label for="navn">Navn</label>
+          <input id="navn" name="navn" type="text" placeholder="Dit navn" />
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="navn@eksempel.dk" />
+
+          <label for="emne">Emne</label>
+          <select id="emne" name="emne">
+            <option value="">Vælg...</option>
+            <option value="sporgsmaal">Spørgsmål</option>
+            <option value="feedback">Feedback</option>
+            <option value="stotte">Ønsker støtte</option>
+          </select>
+
+          <label for="besked">Besked</label>
+          <textarea id="besked" name="besked" rows="5" placeholder="Skriv din besked"></textarea>
+
+          <button type="submit" class="btn primary" aria-disabled="true" disabled>Send besked</button>
+        </form>
+      </div>
+
+      <aside class="staff-cards" aria-label="Kontaktpersoner">
+        <div class="staff">
+          <img src="img/Kvinde 2.jpg" alt="Billede af Mia Lassen" />
+          <h4>Mia Lassen</h4>
+          <p>Rådgiver<br>Telefon: 20180019<br>Mail: mia@sbdk.dk</p>
+        </div>
+
+        <div class="staff">
+          <img src="img/Kvinde 1.jpg" alt="Billede af Sofie Nilsen" />
+          <h4>Sofie Nilsen</h4>
+          <p>Psykolog<br>Telefon: 19102019<br>Mail: sofie@sbdk.dk</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <a href="#" class="footer-link">Hjælp</a>
+      <a href="underside2.html" class="footer-link">Kontakt os</a>
+      <span class="footer-text">CVR-nummer 20113013</span>
+      <a href="#" class="footer-link">Om os</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
